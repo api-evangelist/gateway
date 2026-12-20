@@ -1,7 +1,7 @@
 ---
-title: Agents can now manage AI Gateway through Vercel MCP
-link: https://vercel.com/changelog/agents-can-now-manage-ai-gateway-through-vercel-mcp
-published: '2026-11-24'
+title: Vercel MCP can now run AI Gateway models
+link: https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models
+published: '2026-12-02'
 provider: vercel
 repo: https://github.com/api-evangelist/vercel
 domain: vercel.com
